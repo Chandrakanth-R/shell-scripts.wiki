@@ -2,6 +2,10 @@
 
   `ssh -o StrictHostKeyChecking=no user@something.example.com uptime`
 
+* Search for a file
+
+  `find / -iname name-of the-file`
+
 * Search a text in all the files of a folder
 
   `grep -r "text" /path/to/directory`
