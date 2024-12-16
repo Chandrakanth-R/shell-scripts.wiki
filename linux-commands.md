@@ -1,14 +1,20 @@
 * Add the remote host under known_hosts  
 
-  `ssh -o StrictHostKeyChecking=no user@something.example.com uptime`
+  ```
+  ssh -o StrictHostKeyChecking=no user@something.example.com uptime
+  ```
 
 * Search for a file
 
-  `find / -iname name-of the-file`
+  ```
+  find / -iname name-of the-file
+  ```
 
 * Search a text in all the files of a folder
 
-  `grep -r "text" /path/to/directory`
+  ```
+  grep -r "text" /path/to/directory
+  ```
 
 * Count occurrence of a string in vi
 
